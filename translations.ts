@@ -1,0 +1,223 @@
+export type Lang = 'en' | 'tr' | 'ru';
+
+export const translations: Record<Lang, Record<string, any>> = {
+  en: {
+    nav: { about: 'About', services: 'Services', portfolio: 'Portfolio', pricing: 'Pricing', testimonials: 'Testimonials', contact: 'Contact' },
+    hero: {
+      greeting: 'Hello, I\'m',
+      name: 'Lazizbek Zakirov',
+      roles: ['AI Content Creator', 'Social Media Expert', 'Digital Designer'],
+      tagline: 'I create stunning AI-powered digital content that drives results for businesses worldwide.',
+      cta: 'Hire Me',
+      available: 'Available for Work',
+    },
+    about: {
+      title: 'About Me',
+      p1: 'I\'m a freelance digital creator based in Tashkent, Uzbekistan, specializing in AI-powered content creation and digital design. I leverage cutting-edge AI tools to deliver high-quality work faster and more efficiently than traditional methods.',
+      p2: 'With a global client base spanning Europe, Asia, and the Americas, I bring a unique perspective to every project. My workflow combines the latest AI technologies with creative expertise to produce content that stands out.',
+      p3: 'I work with clients on platforms like Fiverr and Bionluk, and accept payments through Payoneer and USDT for seamless international transactions.',
+      stats: { clients: 'Global Clients', projects: 'Projects Done', satisfaction: 'Satisfaction', experience: 'Years Exp.' },
+    },
+    services: {
+      title: 'My Services',
+      subtitle: 'AI-powered solutions tailored to your business needs',
+      items: [
+        { title: 'AI Social Media Content', desc: 'Engaging posts, stories, and reels created with AI tools for maximum reach and engagement across all platforms.' },
+        { title: 'AI Visual Design', desc: 'Stunning visuals, banners, and graphics generated using advanced AI image tools for your brand identity.' },
+        { title: 'Logo Design', desc: 'Professional, modern logos crafted with AI assistance to perfectly represent your brand\'s identity and values.' },
+        { title: 'Ad Copywriting', desc: 'Compelling ad copy powered by AI that converts. Facebook, Google, Instagram ads that drive real results.' },
+        { title: 'Instagram Management', desc: 'Full Instagram account management including content planning, posting, hashtag strategy, and growth tactics.' },
+        { title: 'Digital Marketing Consulting', desc: 'Strategic consulting to help you leverage AI tools and digital marketing channels for business growth.' },
+      ],
+    },
+    portfolio: {
+      title: 'My Work',
+      subtitle: 'A selection of recent projects',
+      items: [
+        { title: 'Brand Identity — TechFlow', desc: 'Complete AI-generated brand kit including logo, color palette, and social media templates.' },
+        { title: 'Social Media Campaign — EcoLife', desc: '30-day Instagram content calendar with AI-generated visuals and captions.' },
+        { title: 'Ad Creative — FitPro', desc: 'High-converting Facebook & Instagram ad creatives with AI-powered copy.' },
+        { title: 'Logo Collection — StartupHub', desc: 'AI-assisted logo designs for a startup accelerator with multiple variations.' },
+        { title: 'Instagram Growth — CafeVibe', desc: 'From 2K to 15K followers in 3 months with strategic content and AI tools.' },
+        { title: 'Digital Strategy — GlobalTrade', desc: 'Comprehensive digital marketing plan with AI automation workflows.' },
+      ],
+    },
+    pricing: {
+      title: 'Pricing Plans',
+      subtitle: 'Flexible packages for every budget',
+      plans: [
+        { name: 'Starter', price: '$49', period: '/project', features: ['1 Social Media Design', '3 Revisions', 'AI-Generated Content', '48h Delivery', 'Source Files'], popular: false },
+        { name: 'Pro', price: '$149', period: '/project', features: ['5 Social Media Designs', 'Unlimited Revisions', 'AI Content + Copywriting', '24h Priority Delivery', 'Source Files + Brand Kit', 'Hashtag Strategy'], popular: true },
+        { name: 'Premium', price: '$349', period: '/month', features: ['Full Instagram Management', 'Daily AI Content Creation', 'Ad Campaign Management', 'Monthly Analytics Report', 'Growth Strategy', 'Priority Support 24/7'], popular: false },
+      ],
+      cta: 'Get Started',
+    },
+    testimonials: {
+      title: 'What Clients Say',
+      subtitle: 'Real feedback from real clients',
+      items: [
+        { name: 'Sarah Mitchell', role: 'CEO, TechFlow Inc.', location: 'New York, USA', text: 'Lazizbek transformed our brand identity with AI tools. The quality and speed of delivery were beyond expectations. Highly recommend his services!' },
+        { name: 'Mehmet Yılmaz', role: 'Founder, EcoLife TR', location: 'Istanbul, Turkey', text: 'Instagram hesabımızı 3 ayda 10 bin takipçiye ulaştırdı. AI içerik stratejisi muhteşemdi. Kesinlikle tavsiye ediyorum!' },
+        { name: 'Анна Петрова', role: 'Marketing Director, GlobalTrade', location: 'Moscow, Russia', text: 'Лазизбек — настоящий профессионал. Его AI-контент помог нам увеличить конверсию на 40%. Работаем вместе уже полгода!' },
+      ],
+    },
+    contact: {
+      title: 'Get in Touch',
+      subtitle: 'Let\'s discuss your next project',
+      form: { name: 'Your Name', email: 'Your Email', message: 'Your Message', send: 'Send Message', success: 'Message sent successfully!' },
+      payment: 'Accepted Payments',
+      platforms: 'Find Me On',
+    },
+    footer: {
+      tagline: 'AI-Powered Freelance Services',
+      location: 'Tashkent, Uzbekistan',
+      rights: '© 2026 Lazizbek Zakirov. All rights reserved.',
+    },
+  },
+  tr: {
+    nav: { about: 'Hakkımda', services: 'Hizmetler', portfolio: 'Portföy', pricing: 'Fiyatlar', testimonials: 'Referanslar', contact: 'İletişim' },
+    hero: {
+      greeting: 'Merhaba, ben',
+      name: 'Lazizbek Zakirov',
+      roles: ['AI İçerik Üreticisi', 'Sosyal Medya Uzmanı', 'Dijital Tasarımcı'],
+      tagline: 'İşletmeniz için sonuç odaklı, yapay zeka destekli dijital içerikler üretiyorum.',
+      cta: 'Beni Kirala',
+      available: 'Müsait',
+    },
+    about: {
+      title: 'Hakkımda',
+      p1: 'Taşkent, Özbekistan merkezli, yapay zeka destekli içerik üretimi ve dijital tasarım konusunda uzmanlaşmış serbest dijital içerik üreticisiyim. En son AI araçlarını kullanarak geleneksel yöntemlerden daha hızlı ve verimli sonuçlar sunuyorum.',
+      p2: 'Avrupa, Asya ve Amerika\'yı kapsayan global müşteri portföyümle her projeye benzersiz bir bakış açısı getiriyorum. İş akışım en son AI teknolojilerini yaratıcı uzmanlıkla birleştirerek öne çıkan içerikler üretir.',
+      p3: 'Fiverr ve Bionluk gibi platformlarda çalışıyorum. Sorunsuz uluslararası işlemler için Payoneer ve USDT ile ödeme kabul ediyorum.',
+      stats: { clients: 'Global Müşteri', projects: 'Tamamlanan Proje', satisfaction: 'Memnuniyet', experience: 'Yıl Deneyim' },
+    },
+    services: {
+      title: 'Hizmetlerim',
+      subtitle: 'İşletmenize özel yapay zeka destekli çözümler',
+      items: [
+        { title: 'AI Sosyal Medya İçeriği', desc: 'Tüm platformlarda maksimum erişim ve etkileşim için AI araçlarıyla oluşturulan etkileyici paylaşımlar, hikayeler ve reeller.' },
+        { title: 'AI Görsel Tasarım', desc: 'Marka kimliğiniz için gelişmiş AI görsel araçları kullanılarak üretilen çarpıcı görseller, bannerlar ve grafikler.' },
+        { title: 'Logo Tasarımı', desc: 'Markanızın kimliğini ve değerlerini mükemmel şekilde temsil eden, AI destekli profesyonel ve modern logolar.' },
+        { title: 'Reklam Metni Yazarlığı', desc: 'Dönüşüm sağlayan AI destekli etkileyici reklam metinleri. Facebook, Google, Instagram reklamları.' },
+        { title: 'Instagram Hesap Yönetimi', desc: 'İçerik planlaması, paylaşım, hashtag stratejisi ve büyüme taktikleri dahil tam Instagram yönetimi.' },
+        { title: 'Dijital Pazarlama Danışmanlığı', desc: 'AI araçlarını ve dijital pazarlama kanallarını iş büyümesi için kullanmanıza yardımcı stratejik danışmanlık.' },
+      ],
+    },
+    portfolio: {
+      title: 'Çalışmalarım',
+      subtitle: 'Son projelerimden bir seçki',
+      items: [
+        { title: 'Marka Kimliği — TechFlow', desc: 'Logo, renk paleti ve sosyal medya şablonları dahil komple AI üretimli marka kiti.' },
+        { title: 'Sosyal Medya Kampanyası — EcoLife', desc: 'AI üretimli görseller ve başlıklarla 30 günlük Instagram içerik takvimi.' },
+        { title: 'Reklam Kreatifi — FitPro', desc: 'AI destekli metinlerle yüksek dönüşümlü Facebook ve Instagram reklam kreatifleri.' },
+        { title: 'Logo Koleksiyonu — StartupHub', desc: 'Çoklu varyasyonlarla startup hızlandırıcı için AI destekli logo tasarımları.' },
+        { title: 'Instagram Büyümesi — CafeVibe', desc: 'Stratejik içerik ve AI araçlarıyla 3 ayda 2 binden 15 bin takipçiye.' },
+        { title: 'Dijital Strateji — GlobalTrade', desc: 'AI otomasyon iş akışlarıyla kapsamlı dijital pazarlama planı.' },
+      ],
+    },
+    pricing: {
+      title: 'Fiyat Paketleri',
+      subtitle: 'Her bütçeye uygun esnek paketler',
+      plans: [
+        { name: 'Başlangıç', price: '$49', period: '/proje', features: ['1 Sosyal Medya Tasarımı', '3 Revizyon', 'AI Üretilmiş İçerik', '48 Saat Teslimat', 'Kaynak Dosyalar'], popular: false },
+        { name: 'Pro', price: '$149', period: '/proje', features: ['5 Sosyal Medya Tasarımı', 'Sınırsız Revizyon', 'AI İçerik + Metin Yazarlığı', '24 Saat Öncelikli Teslimat', 'Kaynak Dosyalar + Marka Kiti', 'Hashtag Stratejisi'], popular: true },
+        { name: 'Premium', price: '$349', period: '/ay', features: ['Tam Instagram Yönetimi', 'Günlük AI İçerik Üretimi', 'Reklam Kampanya Yönetimi', 'Aylık Analitik Rapor', 'Büyüme Stratejisi', '7/24 Öncelikli Destek'], popular: false },
+      ],
+      cta: 'Başla',
+    },
+    testimonials: {
+      title: 'Müşteri Yorumları',
+      subtitle: 'Gerçek müşterilerden gerçek geri bildirimler',
+      items: [
+        { name: 'Sarah Mitchell', role: 'CEO, TechFlow Inc.', location: 'New York, ABD', text: 'Lazizbek, AI araçlarıyla marka kimliğimizi dönüştürdü. Teslimat kalitesi ve hızı beklentilerin ötesindeydi. Hizmetlerini kesinlikle tavsiye ederim!' },
+        { name: 'Mehmet Yılmaz', role: 'Kurucu, EcoLife TR', location: 'İstanbul, Türkiye', text: 'Instagram hesabımızı 3 ayda 10 bin takipçiye ulaştırdı. AI içerik stratejisi muhteşemdi. Kesinlikle tavsiye ediyorum!' },
+        { name: 'Анна Петрова', role: 'Pazarlama Direktörü, GlobalTrade', location: 'Moskova, Rusya', text: 'Лазизбек — настоящий профессионал. Его AI-контент помог нам увеличить конверсию на 40%. Работаем вместе уже полгода!' },
+      ],
+    },
+    contact: {
+      title: 'İletişime Geç',
+      subtitle: 'Bir sonraki projenizi konuşalım',
+      form: { name: 'Adınız', email: 'E-posta', message: 'Mesajınız', send: 'Mesaj Gönder', success: 'Mesaj başarıyla gönderildi!' },
+      payment: 'Kabul Edilen Ödemeler',
+      platforms: 'Beni Bulun',
+    },
+    footer: {
+      tagline: 'AI Destekli Freelance Hizmetler',
+      location: 'Taşkent, Özbekistan',
+      rights: '© 2026 Lazizbek Zakirov. Tüm hakları saklıdır.',
+    },
+  },
+  ru: {
+    nav: { about: 'Обо мне', services: 'Услуги', portfolio: 'Портфолио', pricing: 'Цены', testimonials: 'Отзывы', contact: 'Контакт' },
+    hero: {
+      greeting: 'Привет, я',
+      name: 'Лазизбек Закиров',
+      roles: ['AI Контент-Создатель', 'Эксперт Соцсетей', 'Цифровой Дизайнер'],
+      tagline: 'Создаю потрясающий цифровой контент на основе ИИ, который приносит результаты бизнесу по всему миру.',
+      cta: 'Нанять меня',
+      available: 'Доступен',
+    },
+    about: {
+      title: 'Обо мне',
+      p1: 'Я фриланс-создатель цифрового контента из Ташкента, Узбекистан, специализируюсь на создании контента и цифровом дизайне с использованием ИИ. Я использую передовые AI-инструменты для более быстрой и эффективной работы.',
+      p2: 'С глобальной клиентской базой в Европе, Азии и Америке я привношу уникальный взгляд в каждый проект. Мой рабочий процесс сочетает новейшие AI-технологии с творческим мастерством.',
+      p3: 'Работаю с клиентами на Fiverr и Bionluk. Принимаю оплату через Payoneer и USDT для удобных международных переводов.',
+      stats: { clients: 'Клиентов', projects: 'Проектов', satisfaction: 'Довольных', experience: 'Лет опыта' },
+    },
+    services: {
+      title: 'Мои услуги',
+      subtitle: 'AI-решения, адаптированные под ваш бизнес',
+      items: [
+        { title: 'AI Контент для Соцсетей', desc: 'Увлекательные посты, сторис и рилс, созданные с помощью AI для максимального охвата на всех платформах.' },
+        { title: 'AI Визуальный Дизайн', desc: 'Потрясающие визуалы, баннеры и графика, созданные с помощью продвинутых AI-инструментов.' },
+        { title: 'Дизайн Логотипов', desc: 'Профессиональные современные логотипы с AI-поддержкой, идеально представляющие вашу марку.' },
+        { title: 'Рекламный Копирайтинг', desc: 'Убедительные рекламные тексты на базе AI. Реклама в Facebook, Google, Instagram с реальными результатами.' },
+        { title: 'Управление Instagram', desc: 'Полное управление Instagram: планирование контента, публикации, стратегия хэштегов и рост.' },
+        { title: 'Консалтинг по Маркетингу', desc: 'Стратегический консалтинг по использованию AI-инструментов и цифровых каналов для роста бизнеса.' },
+      ],
+    },
+    portfolio: {
+      title: 'Мои работы',
+      subtitle: 'Подборка последних проектов',
+      items: [
+        { title: 'Бренд — TechFlow', desc: 'Полный AI-брендбук: логотип, цветовая палитра и шаблоны для соцсетей.' },
+        { title: 'SMM Кампания — EcoLife', desc: '30-дневный контент-план для Instagram с AI-визуалами и подписями.' },
+        { title: 'Рекламные Креативы — FitPro', desc: 'Высококонверсионные креативы для Facebook и Instagram с AI-текстами.' },
+        { title: 'Логотипы — StartupHub', desc: 'AI-дизайн логотипов для стартап-акселератора с множеством вариаций.' },
+        { title: 'Рост Instagram — CafeVibe', desc: 'С 2 тыс. до 15 тыс. подписчиков за 3 месяца с AI-стратегией.' },
+        { title: 'Стратегия — GlobalTrade', desc: 'Комплексный план цифрового маркетинга с AI-автоматизацией.' },
+      ],
+    },
+    pricing: {
+      title: 'Тарифные планы',
+      subtitle: 'Гибкие пакеты для любого бюджета',
+      plans: [
+        { name: 'Старт', price: '$49', period: '/проект', features: ['1 Дизайн для Соцсетей', '3 Правки', 'AI-Контент', 'Доставка 48ч', 'Исходные файлы'], popular: false },
+        { name: 'Про', price: '$149', period: '/проект', features: ['5 Дизайнов для Соцсетей', 'Безлимитные Правки', 'AI Контент + Копирайтинг', 'Приоритетная Доставка 24ч', 'Исходники + Брендбук', 'Стратегия Хэштегов'], popular: true },
+        { name: 'Премиум', price: '$349', period: '/месяц', features: ['Полное Управление Instagram', 'Ежедневный AI-Контент', 'Управление Рекламой', 'Ежемесячный Отчёт', 'Стратегия Роста', 'Поддержка 24/7'], popular: false },
+      ],
+      cta: 'Начать',
+    },
+    testimonials: {
+      title: 'Отзывы клиентов',
+      subtitle: 'Реальные отзывы от реальных клиентов',
+      items: [
+        { name: 'Sarah Mitchell', role: 'CEO, TechFlow Inc.', location: 'Нью-Йорк, США', text: 'Лазизбек преобразил наш бренд с помощью AI-инструментов. Качество и скорость превзошли ожидания. Настоятельно рекомендую!' },
+        { name: 'Mehmet Yılmaz', role: 'Основатель, EcoLife TR', location: 'Стамбул, Турция', text: 'Довёл наш Instagram до 10 тысяч подписчиков за 3 месяца. AI-стратегия контента была великолепной!' },
+        { name: 'Анна Петрова', role: 'Директор по маркетингу, GlobalTrade', location: 'Москва, Россия', text: 'Лазизбек — настоящий профессионал. Его AI-контент помог нам увеличить конверсию на 40%. Работаем вместе уже полгода!' },
+      ],
+    },
+    contact: {
+      title: 'Связаться',
+      subtitle: 'Давайте обсудим ваш следующий проект',
+      form: { name: 'Ваше имя', email: 'Ваш Email', message: 'Ваше сообщение', send: 'Отправить', success: 'Сообщение отправлено!' },
+      payment: 'Принимаемые платежи',
+      platforms: 'Найти меня',
+    },
+    footer: {
+      tagline: 'AI-Фриланс Услуги',
+      location: 'Ташкент, Узбекистан',
+      rights: '© 2026 Лазизбек Закиров. Все права защищены.',
+    },
+  },
+};
